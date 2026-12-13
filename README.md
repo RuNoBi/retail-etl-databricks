@@ -1,4 +1,3 @@
-# retail-etl-azure-databricks
 # Online Retail ETL Project (Databricks + Delta Lake)
 
 ## Project Objective
